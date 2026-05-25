@@ -1,0 +1,4 @@
+interface:
+  display_name: "基金交易信号"
+  short_description: "分析基金代码、近30天走势、公告并生成交易信号中文报告"
+  default_prompt: "使用 $fund-trading-signal 分析一个基金代码，整理走势、公告和今日动作建议。"
